@@ -1,0 +1,15 @@
+data/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+slurm/site.env
+nnUNet_raw/
+nnUNet_preprocessed/
+nnUNet_results/
+predictions/
+logs/
+*.pth
+*.nii.gz
+*.npz
+.pytest_cache/

@@ -1,0 +1,145 @@
+{
+  "n_cases": 81,
+  "n_rows_per_file": 243,
+  "method": "paired patient percentile bootstrap; 50000 resamples; seed=20260927; unadjusted exploratory CIs conditional on fixed fold/models",
+  "dice": [
+    {
+      "label": "macro",
+      "mean2d": 0.8714601322966821,
+      "mean3d": 0.8764586127129389,
+      "delta": 0.004998480416256858,
+      "ci95": [
+        0.0021663824507327364,
+        0.007931546077590857
+      ],
+      "improved": 54,
+      "worse": 27,
+      "ties": 0
+    },
+    {
+      "label": "femoral_cartilage",
+      "mean2d": 0.9036708685477453,
+      "mean3d": 0.9017673656928292,
+      "delta": -0.001903502854915968,
+      "ci95": [
+        -0.0048785751614520215,
+        0.0010953710548798079
+      ],
+      "improved": 38,
+      "worse": 43,
+      "ties": 0
+    },
+    {
+      "label": "medial_tibial_cartilage",
+      "mean2d": 0.8467020473945351,
+      "mean3d": 0.8553936744777791,
+      "delta": 0.008691627083244042,
+      "ci95": [
+        0.0042068637553470825,
+        0.013343214038554355
+      ],
+      "improved": 52,
+      "worse": 29,
+      "ties": 0
+    },
+    {
+      "label": "lateral_tibial_cartilage",
+      "mean2d": 0.8640074809477658,
+      "mean3d": 0.8722147979682081,
+      "delta": 0.008207317020442525,
+      "ci95": [
+        0.0035523441552329483,
+        0.012908047969922832
+      ],
+      "improved": 54,
+      "worse": 27,
+      "ties": 0
+    }
+  ],
+  "largest_gains": [
+    {
+      "case_id": "oaizib_137",
+      "dice2d": 0.8819520964215886,
+      "dice3d": 0.9233720984296777,
+      "delta": 0.04142000200808915
+    },
+    {
+      "case_id": "oaizib_254",
+      "dice2d": 0.7257473831614925,
+      "dice3d": 0.764039394046967,
+      "delta": 0.038292010885474514
+    },
+    {
+      "case_id": "oaizib_298",
+      "dice2d": 0.7678993878614985,
+      "dice3d": 0.8041266061359317,
+      "delta": 0.036227218274433204
+    }
+  ],
+  "largest_losses": [
+    {
+      "case_id": "oaizib_183",
+      "dice2d": 0.9006575476430716,
+      "dice3d": 0.8797579408749484,
+      "delta": -0.02089960676812319
+    },
+    {
+      "case_id": "oaizib_191",
+      "dice2d": 0.8437353176120531,
+      "dice3d": 0.8243452144317992,
+      "delta": -0.019390103180253915
+    },
+    {
+      "case_id": "oaizib_358",
+      "dice2d": 0.786175335486401,
+      "dice3d": 0.7694498094213912,
+      "delta": -0.016725526065009766
+    }
+  ],
+  "lowest_3d": [
+    {
+      "case_id": "oaizib_254",
+      "dice2d": 0.7257473831614925,
+      "dice3d": 0.764039394046967,
+      "delta": 0.038292010885474514
+    },
+    {
+      "case_id": "oaizib_358",
+      "dice2d": 0.786175335486401,
+      "dice3d": 0.7694498094213912,
+      "delta": -0.016725526065009766
+    },
+    {
+      "case_id": "oaizib_362",
+      "dice2d": 0.7841737578043239,
+      "dice3d": 0.7750871109635958,
+      "delta": -0.009086646840728019
+    }
+  ],
+  "hd95": [
+    {
+      "label": "femoral_cartilage",
+      "mean_difference": -0.006509194575760505,
+      "median_paired_difference": 0.0,
+      "improved": 30,
+      "worse": 26,
+      "ties_within_0_0001mm": 25
+    },
+    {
+      "label": "medial_tibial_cartilage",
+      "mean_difference": 0.07534271740562537,
+      "median_paired_difference": 0.0,
+      "improved": 35,
+      "worse": 35,
+      "ties_within_0_0001mm": 11
+    },
+    {
+      "label": "lateral_tibial_cartilage",
+      "mean_difference": -0.19201969275260708,
+      "median_paired_difference": -0.08606644317430268,
+      "improved": 49,
+      "worse": 26,
+      "ties_within_0_0001mm": 6
+    }
+  ]
+}

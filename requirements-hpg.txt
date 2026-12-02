@@ -1,0 +1,4 @@
+-r requirements.txt
+nnunetv2==2.8.1
+# Install the CUDA-compatible PyTorch build for the allocated node first.
+# nnU-Net 2.8.1 excludes PyTorch 2.9.x. Record pip freeze after installation.

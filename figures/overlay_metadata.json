@@ -1,0 +1,33 @@
+{
+  "shape": [
+    160,
+    384,
+    384
+  ],
+  "slice": 91,
+  "selection": "maximum reference lateral cartilage area; not chosen by prediction error",
+  "window": [
+    8.0,
+    198.0
+  ],
+  "roi_mm": [
+    37.91666769981384,
+    78.38541880249977,
+    49.58333468437195,
+    63.80208507180214
+  ],
+  "lateral_full_volume": [
+    {
+      "tp": 8132,
+      "fn": 2057,
+      "fp": 7934,
+      "dice": 0.6194629594362978
+    },
+    {
+      "tp": 8686,
+      "fn": 1503,
+      "fp": 8849,
+      "dice": 0.626605107488097
+    }
+  ]
+}
