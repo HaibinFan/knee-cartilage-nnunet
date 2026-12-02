@@ -155,6 +155,31 @@ sampling. Images and prediction files are not included; obtain them from the
 original experiment or reproduce the models. General overlays are also supported
 by `scripts/overlay.py`.
 
+## Supplementary training-set Dice
+
+Training Dice is computed from complete original-space predictions for the **323
+fold 0 training cases only**, using the same final checkpoint and default mirroring
+as test inference. The 81 validation cases in imagesTr are excluded by split IDs.
+This is resubstitution performance, not validation/test performance. It is useful
+for describing fit and train–test gaps, but must not be used as evidence of
+external generalization. No retraining is required.
+
+After sourcing the project environment, submit one job per configuration:
+
+```bash
+sbatch --account="$HPG_ACCOUNT" --qos="$HPG_QOS" --partition=hpg-turin --gres=gpu:l4:1 slurm/training_dice.sbatch 2d
+sbatch --account="$HPG_ACCOUNT" --qos="$HPG_QOS" --partition=hpg-turin --gres=gpu:l4:1 slurm/training_dice.sbatch 3d_fullres
+```
+
+Outputs are `reports/train_fold0_final/CONFIG/summary.json` and
+`per_case_dice.csv`; predictions are in `predictions/train_fold0_final/CONFIG`.
+The script also records the checkpoint hash, exact case IDs and separate
+prediction-command/evaluation wall times. Dice uses the same formula, empty-mask
+policy and geometry checks as the test evaluator. HD95 is omitted in this
+supplement to reduce CPU cost. Training-set scores have **not** yet been obtained
+as of preparation of this supplementary task; no estimated scores are substituted.
+Once both jobs finish, use their class mean/SD and macro Dice to extend the report.
+
 ## Repository and sources
 
 Project repository: https://github.com/HaibinFan/knee-cartilage-nnunet
