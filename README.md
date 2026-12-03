@@ -9,6 +9,7 @@ was trained. There are no ensemble results in this report package.
 
 | Endpoint | 2D | 3D |
 |---|---:|---:|
+| Training macro Dice, 323 patients | 0.941728 | 0.886236 |
 | Validation macro Dice, 81 patients | 0.871460 | 0.876459 |
 | Test macro Dice, 103 patients | 0.876182 | 0.878309 |
 | Typical epoch time, one NVIDIA L4 | ~80 s | ~108 s |
@@ -176,9 +177,16 @@ Outputs are `reports/train_fold0_final/CONFIG/summary.json` and
 The script also records the checkpoint hash, exact case IDs and separate
 prediction-command/evaluation wall times. Dice uses the same formula, empty-mask
 policy and geometry checks as the test evaluator. HD95 is omitted in this
-supplement to reduce CPU cost. Training-set scores have **not** yet been obtained
-as of preparation of this supplementary task; no estimated scores are substituted.
-Once both jobs finish, use their class mean/SD and macro Dice to extend the report.
+supplement to reduce CPU cost. Training-set evaluation completed successfully: job 53893745 (2D, 19:17) and
+53893747 (3D, 1:56:50). These elapsed times include prediction and Dice evaluation,
+not retraining. User-supplied summaries are in `reports/train_fold0_final`;
+`import_source.json` records their provenance. Per-case training CSVs and checkpoint
+hashes have not been imported. `reports/train_test_comparison.csv` contains the
+summary-level comparison (regenerate with `python scripts/summarize_train_test.py`).
+Macro train-minus-test gaps are 6.555 percentage points
+for 2D and 0.793 for 3D. The larger 2D gap is consistent with stronger training-set
+fit; it does not establish 3D superiority or isolate the cause of generalization
+differences. The existing paired test comparison remains unchanged.
 
 ## Repository and sources
 

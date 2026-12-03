@@ -1,0 +1,44 @@
+{
+  "n_volumes": 323,
+  "split": "fold_0_train",
+  "checkpoint": "checkpoint_final.pth",
+  "interpretation": "Resubstitution performance on training patients; not an estimate of generalization.",
+  "evaluation_space": "original full 3D image space",
+  "classes": {
+    "femoral_cartilage": {
+      "status_counts": {
+        "ok": 323
+      },
+      "dice": {
+        "n_defined": 323,
+        "mean": 0.9039320235648428,
+        "std": 0.021448827598688786,
+        "median": 0.9053008275553568
+      }
+    },
+    "medial_tibial_cartilage": {
+      "status_counts": {
+        "ok": 323
+      },
+      "dice": {
+        "n_defined": 323,
+        "mean": 0.8695345915236853,
+        "std": 0.04298037652030755,
+        "median": 0.8740485512920908
+      }
+    },
+    "lateral_tibial_cartilage": {
+      "status_counts": {
+        "ok": 323
+      },
+      "dice": {
+        "n_defined": 323,
+        "mean": 0.8852416381775539,
+        "std": 0.044123117222110216,
+        "median": 0.889684247507795
+      }
+    }
+  },
+  "empty_policy": "both empty excluded and counted; one empty Dice=0",
+  "macro_dice": 0.8862360844220273
+}

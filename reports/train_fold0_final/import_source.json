@@ -1,0 +1,21 @@
+{
+  "source": "User-pasted HiPerGator summary.json and sacct output, received 2026-12-03",
+  "not_downloaded_directly": true,
+  "per_case_dice_csv_received": false,
+  "checkpoint_hash_provenance_received": false,
+  "jobs": {
+    "2d": {
+      "job_id": "53893745",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:19:17"
+    },
+    "3d_fullres": {
+      "job_id": "53893747",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "01:56:50"
+    }
+  },
+  "timing_scope": "Whole supplementary training-set prediction and Dice-evaluation job; not model training and not isolated inference."
+}
